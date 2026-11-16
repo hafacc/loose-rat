@@ -65,5 +65,23 @@
       </svg>
     </button>
   </Search>
+  <footer class="flex justify-center gap-x-4 text-muted-foreground text-sm">
+    <a
+      class="hover:underline"
+      href="https://github.com/hafacc/loose-rat/issues"
+      target="_blank"
+      rel="noreferrer"
+    >
+      Feedback
+    </a>
+    <a
+      class="hover:underline"
+      href="https://github.com/hafacc/loose-rat"
+      target="_blank"
+      rel="noreferrer"
+    >
+      Source
+    </a>
+  </footer>
   <DialectMenu bind:open={menuOpen} selected={dialects} />
 </main>

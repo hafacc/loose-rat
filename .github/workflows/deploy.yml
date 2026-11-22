@@ -1,6 +1,6 @@
 name: deploy
 
-# Manual-only: run from the Actions tab, or via the dispatch in automerge.yml.
+# Manual-only: run from the Actions tab.
 on:
   workflow_dispatch:
 

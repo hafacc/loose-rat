@@ -5,10 +5,18 @@ import { assets, immutable, prerendered } from "$app/manifest";
 import { self } from "$app/service-worker";
 
 const CACHE = `site-${version}`;
+// static files for hosts, crawlers and link previews, never fetched by the page
+const UNUSED = new Set([
+  "CNAME",
+  "og.png",
+  "robots.txt",
+  "sitemap.xml",
+  "sw.js",
+]);
 // the page's own path is empty, which alone would name this file
-const PATHS = [...immutable, ...assets, ...prerendered].map(
-  ({ path }) => `./${path}`,
-);
+const PATHS = [...immutable, ...assets, ...prerendered]
+  .filter(({ path }) => !UNUSED.has(path))
+  .map(({ path }) => `./${path}`);
 
 async function save(): Promise<void> {
   const cache = await caches.open(CACHE);

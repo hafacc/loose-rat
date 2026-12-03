@@ -10,11 +10,11 @@ Live at [looserat.hafa.cc](https://looserat.hafa.cc/).
 
 ```sh
 bun install
-bun dev        # serve locally
-bun lint       # type check, lint and format check
+bun dev     # serve locally
+bun lint    # type check, lint and format check
 bun test
-bun run build  # write the site to build/
-bun run data   # rebuild the word list from its sources
+bun export  # write the site to build/
+bun data    # rebuild the word list from its sources
 ```
 
 Pronunciations come from [ipa-dict](https://github.com/open-dict-data/ipa-dict)'s American English list and word order from Peter Norvig's [web unigram counts](https://norvig.com/ngrams/). Dialect rules are taken from Wikipedia's [sound correspondences between English accents](https://en.wikipedia.org/wiki/Sound_correspondences_between_English_accents).

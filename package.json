@@ -14,7 +14,7 @@
     "data": "bun scripts/build-data.ts"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.5.15",
+    "@biomejs/biome": "^2.6.9",
     "@fontsource-variable/bricolage-grotesque": "^5.3.0",
     "@fontsource/noto-sans": "^5.3.0",
     "@sveltejs/adapter-static": "^4.0.1",

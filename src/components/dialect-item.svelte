@@ -41,8 +41,8 @@
   >
   <span
     class={[
-      "inline-block rounded-full border-2 border-foreground px-3 py-0.5 peer-checked:bg-primary peer-checked:text-primary-foreground peer-indeterminate:stripes peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2",
-      heading ? "font-bold" : "font-medium text-sm",
+      "border-foreground peer-checked:bg-primary peer-checked:text-primary-foreground peer-indeterminate:stripes inline-block rounded-full border-2 px-3 py-0.5 peer-focus-visible:outline-2 peer-focus-visible:outline-offset-2",
+      heading ? "font-bold" : "text-sm font-medium",
     ]}
   >
     {name}

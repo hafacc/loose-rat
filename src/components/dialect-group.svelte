@@ -44,7 +44,7 @@
       <DialectItem dialects={keys} {selected} {name} heading />
       <button
         type="button"
-        class="grid size-7 place-items-center rounded-full border-2 border-foreground"
+        class="border-foreground grid size-7 place-items-center rounded-full border-2"
         aria-label={name}
         aria-expanded={open}
         onclick={toggle}

@@ -3,7 +3,7 @@
   import type { SvelteSet } from "svelte/reactivity";
   // imported here rather than by the worker so the offline copy of the site includes it
   import wordsUrl from "../data/words.txt?url";
-  import type { EntryData, Query, Result } from "../lib/types";
+  import type { EntryData, Query, Result } from "../lib/types.ts";
   import Entry from "./entry.svelte";
 
   // rows drawn at first, and added each time the list is scrolled to its end
@@ -135,10 +135,10 @@
   {/if}
   <div class="flex items-center gap-x-2.5 pb-1">
     <div
-      class="flex min-w-0 grow items-baseline gap-x-2 rounded-full bg-card px-5 py-2.5 text-card-foreground shadow-hard outline-offset-2 focus-within:outline-2"
+      class="bg-card text-card-foreground shadow-hard flex min-w-0 grow items-baseline gap-x-2 rounded-full px-5 py-2.5 outline-offset-2 focus-within:outline-2"
     >
       <input
-        class="min-w-0 grow bg-transparent font-bold text-xl outline-none placeholder:font-medium placeholder:text-card-foreground/60"
+        class="placeholder:text-card-foreground/60 min-w-0 grow bg-transparent text-xl font-bold outline-none placeholder:font-medium"
         bind:value={search}
         onkeydown={blurOnEnter}
         placeholder="enter word..."

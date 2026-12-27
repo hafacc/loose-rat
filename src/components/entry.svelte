@@ -17,10 +17,10 @@
 <div class="flex items-center justify-between gap-x-3">
   <div class="flex min-w-0 flex-col">
     <!-- flex, so the line breaks between the parts add no gaps to the word -->
-    <span class="flex font-extrabold text-2xl leading-tight">
+    <span class="flex text-2xl leading-tight font-extrabold">
       <span>{parts[0]}</span>
       {#if parts[1] !== ""}
-        <span class="mx-px rounded-lg bg-mark px-1 text-mark-foreground">
+        <span class="bg-mark text-mark-foreground mx-px rounded-lg px-1">
           {parts[1]}
         </span>
       {/if}
@@ -31,7 +31,7 @@
   <div class="flex flex-wrap justify-end gap-1.5">
     {#each other.slice(0, SHOWN) as remainder (remainder)}
       <span
-        class="rounded-full bg-card px-3.5 py-0.5 font-bold text-card-foreground shadow-hard-sm"
+        class="bg-card text-card-foreground shadow-hard-sm rounded-full px-3.5 py-0.5 font-bold"
       >
         {remainder}
       </span>

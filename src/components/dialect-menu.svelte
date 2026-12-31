@@ -31,28 +31,28 @@
 
 <dialog
   bind:this={dialog}
-  class="top-auto bottom-0 m-0 mx-auto h-[88%] max-h-none w-full max-w-lg translate-y-full rounded-t-3xl bg-sheet text-foreground transition-[translate,display,overlay] transition-discrete duration-300 backdrop:bg-backdrop/50 open:translate-y-0 starting:open:translate-y-full"
+  class="bg-sheet text-foreground backdrop:bg-backdrop/50 top-auto bottom-0 m-0 mx-auto h-[88%] max-h-none w-full max-w-lg translate-y-full rounded-t-3xl transition-[translate,display,overlay] transition-discrete duration-300 open:translate-y-0 starting:open:translate-y-full"
   onclose={close}
 >
   <div class="flex h-full flex-col gap-y-3 p-4 pt-2">
-    <div class="h-1.5 w-11 self-center rounded-full bg-foreground/30"></div>
+    <div class="bg-foreground/30 h-1.5 w-11 self-center rounded-full"></div>
     <header class="flex items-center gap-x-2">
-      <h1 class="grow font-extrabold text-2xl">Dialect Choices</h1>
+      <h1 class="grow text-2xl font-extrabold">Dialect Choices</h1>
       <button
         type="button"
-        class="rounded-full bg-primary px-4 py-1 font-bold text-primary-foreground"
+        class="bg-primary text-primary-foreground rounded-full px-4 py-1 font-bold"
         onclick={close}
       >
         Close
       </button>
     </header>
     <input
-      class="rounded-full border-2 border-foreground bg-transparent px-4 py-2 placeholder:text-muted-foreground focus:outline-2 focus:outline-offset-2"
+      class="border-foreground placeholder:text-muted-foreground rounded-full border-2 bg-transparent px-4 py-2 focus:outline-2 focus:outline-offset-2"
       bind:value={typed}
       placeholder="filter dialects..."
     >
     <div
-      class="flex grow flex-col gap-y-2.5 overflow-y-auto overscroll-contain pr-2 [scrollbar-gutter:stable]"
+      class="flex grow [scrollbar-gutter:stable] flex-col gap-y-2.5 overflow-y-auto overscroll-contain pr-2"
     >
       {#if filter === ""}
         <div>

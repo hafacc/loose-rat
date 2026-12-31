@@ -34,18 +34,18 @@
 <main class="mx-auto flex h-full max-w-lg flex-col gap-y-2 p-4">
   <header class="flex items-center gap-x-2">
     <Rat class="size-7" />
-    <h1 class="font-extrabold text-2xl">Loose RAT Helper</h1>
+    <h1 class="text-2xl font-extrabold">Loose RAT Helper</h1>
   </header>
   <Search {dialects} paused={menuOpen}>
     <button
       type="button"
-      class="relative grid size-12 shrink-0 place-items-center rounded-full bg-primary text-primary-foreground"
+      class="bg-primary text-primary-foreground relative grid size-12 shrink-0 place-items-center rounded-full"
       aria-label="Dialect Choices"
       onclick={openMenu}
     >
       {#if dialects.size > 0}
         <span
-          class="-top-1.5 -right-1.5 absolute rounded-full bg-badge px-1.5 font-bold text-badge-foreground text-xs tabular-nums"
+          class="bg-badge text-badge-foreground absolute -top-1.5 -right-1.5 rounded-full px-1.5 text-xs font-bold tabular-nums"
         >
           {dialects.size}
         </span>
@@ -65,7 +65,7 @@
       </svg>
     </button>
   </Search>
-  <footer class="flex justify-center gap-x-4 text-muted-foreground text-sm">
+  <footer class="text-muted-foreground flex justify-center gap-x-4 text-sm">
     <a
       class="hover:underline"
       href="https://github.com/hafacc/loose-rat/issues"
